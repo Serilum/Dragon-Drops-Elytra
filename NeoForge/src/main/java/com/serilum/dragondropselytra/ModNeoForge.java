@@ -1,7 +1,7 @@
 package com.serilum.dragondropselytra;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.dragondropselytra.neoforge.events.NeoForgeDragonEvent;
 import com.serilum.dragondropselytra.util.Reference;
 import net.neoforged.neoforge.common.NeoForge;
