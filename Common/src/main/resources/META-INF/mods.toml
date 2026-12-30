@@ -6,7 +6,7 @@ logoFile="icon.png"
 
 [[mods]]
 modId="dragondropselytra"
-version="3.7"
+version="3.8"
 displayName="Dragon Drops Elytra"
 displayURL="https://serilum.com/mod/dragon-drops-elytra"
 authors="Serilum"
@@ -22,7 +22,7 @@ If you would like to contribute too, check out https://serilum.com/donate Apprec
 [[dependencies.dragondropselytra]]
     modId="collective"
     mandatory=true
-    versionRange="[9.2,)"
+    versionRange="[9.12,)"
     ordering="NONE"
     side="BOTH"
 
